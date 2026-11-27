@@ -1,5 +1,9 @@
 # Changelog: zerofront/module-zero-ai-assistant
 
+## 1.3.12
+
+- Suggests the Staging bridge next to the other bridges.
+
 ## 1.3.11
 
 - The tools and commands for Zero Blog, Banner, Reviews, Returns and Quote Request are no longer in this package: install `zerofront/module-zero-<name>-ai-assistant` for each module you use (suggested by this package). The package no longer needs `magento/module-review`. Nothing in it is fetched through the ObjectManager any more.

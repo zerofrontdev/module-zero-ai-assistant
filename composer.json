@@ -2,7 +2,7 @@
     "name": "zerofront/module-zero-ai-assistant",
     "description": "Zero for Magento Open Source: an AI assistant in the admin for the catalog, content and orders, with confirmation before every change.",
     "type": "magento2-module",
-    "version": "1.3.11",
+    "version": "1.3.12",
     "license": [
         "OSL-3.0",
         "AFL-3.0"
@@ -43,7 +43,7 @@
         "magento/module-shipping": "*",
         "magento/module-store": "*",
         "magento/module-user": "*",
-        "zerofront/module-zero-cms": "^1.3.11"
+        "zerofront/module-zero-cms": "^1.3.12"
     },
     "replace": {
         "fixstacks/module-zero-ai-assistant": "self.version"
@@ -53,7 +53,8 @@
         "zerofront/module-zero-banner-ai-assistant": "tools for Zero Banner",
         "zerofront/module-zero-reviews-ai-assistant": "tools and a command for Zero Reviews",
         "zerofront/module-zero-returns-ai-assistant": "tools and a command for Zero Returns",
-        "zerofront/module-zero-quote-request-ai-assistant": "tools and a command for Zero Quote Request"
+        "zerofront/module-zero-quote-request-ai-assistant": "tools and a command for Zero Quote Request",
+        "zerofront/module-zero-staging-ai-assistant": "tools for Zero Staging"
     },
     "autoload": {
         "files": [
